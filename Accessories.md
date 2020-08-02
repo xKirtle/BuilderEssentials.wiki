@@ -1,4 +1,3 @@
-# Accessories
 ## ![BuildInPeace](https://i.imgur.com/BD5O8hr.png) Build In Peace
 Disables all hostile events/invasions/bosses/NPCs (except for Town NPC's) and keeps the time fixed at 12pm.
 
