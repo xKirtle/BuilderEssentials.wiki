@@ -41,7 +41,7 @@ Right | Removes "working" tiles
 
 Below we can see that the "working" tile is the Boreal Wood. The selection (blue squares) ranges from a 1x1-6x6 area of tiles.
 
-![ExampleImage](https://i.imgur.com/dL4Dniv.png)
+![Demo](https://i.imgur.com/LKlgrlW.gif)
 
 Selection must be increased/decreased with a hotkey that is **DISABLED** by default.
 
