@@ -92,26 +92,27 @@ Left | Places the mirror axis
 The Mirror Axis will turn Red if not valid (needs to be fully inside a selection) and Yellow if valid.
 Mirror Axis can be 1 or 2 wide in all 4 directions.
 
-![ExampleUI](https://i.imgur.com/8s9Hxam.png)
+![ExampleUI](https://i.imgur.com/vPsfQPN.gif)
 
 ### Recipe
-| How to obtain |
-| --------- |
-| This item is unobtainable in survival, however, you can spawn it with the help of mods like Hero's Mod or Cheat Sheet. |
+| Materials | Station |
+| --------- | ------- |
+| 1x <img title="Any Magic Mirror" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1d/Magic_Mirror.png/revision/latest/scale-to-width-down/24?cb=20200516215014" width="24"> + 25x <img title="Soul of Light" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/3/3d/Soul_of_Light.gif/revision/latest/scale-to-width-down/22?cb=20171118022840" width="22"> + 25x <img title="Soul of Night" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/0/02/Soul_of_Night.gif/revision/latest/scale-to-width-down/22?cb=20171118022842" width="22">| <img title="Mythril Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png?version=96505421b5bfb47c2c6d184c0f01bfd4" width="32"> <img title="Orichalcum Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/dc/Orichalcum_Anvil.png?version=4b1345f8f3cd79198e8a1128db771b92" width="32"> |
+
 
 # Placeable
 
 ## ![PreHardmodeCraftingStation](https://i.imgur.com/IuUcWqy.png) PreHardmode Crafting Station
-Craftable by combining all of the Pre Hardmode Crafting Stations on a Demon Altar.
+Craftable by combining all of the [Pre Hardmode Crafting Stations](https://terraria.gamepedia.com/Crafting_stations#Pre-Hardmode) on a Demon Altar.
 
 ## ![HarmodeCraftingStation](https://i.imgur.com/CAZLs8d.png) Hardmode Crafting Station
-Craftable by combining all of the Hardmode Crafting Stations on a Demon Altar.
+Craftable by combining all of the [Hardmode Crafting Stations](https://terraria.gamepedia.com/Crafting_stations#Hardmode) on a Demon Altar.
 
 ## ![SpecializedCraftingStation](https://i.imgur.com/OBuvpA8.png) Specialized Crafting Station
-Craftable by combining all of the Specialized Crafting Stations on a Hardmode Anvil.
+Craftable by combining all of the [Specialized Crafting Stations](https://terraria.gamepedia.com/Crafting_stations#Specialized) on a Hardmode Anvil.
 
 ## ![ThemedFurnitureCraftingStation](https://i.imgur.com/NembymT.png) Themed Furniture Crafting Station
-Craftable by combining all of the Themed Crafting Stations on a Hardmode Anvil.
+Craftable by combining all of the [Themed Crafting Stations](https://terraria.gamepedia.com/Crafting_stations#Themed_furniture) on a Hardmode Anvil.
 
 ## ![MultiCraftingStation](https://i.imgur.com/oFQa9AR.gif) Multi Crafting Station
 Craftable by combining all of the 4 Crafting Stations above in the Tinkerer's Workbench.
