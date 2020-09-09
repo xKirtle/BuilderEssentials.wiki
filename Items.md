@@ -110,7 +110,7 @@ Left | Places "working" tiles
 Right | Makes selection
 LShift | Square selection (Circles/Squares)
 
-![Demo](https://i.imgur.com/wKv9MSR.gif)
+[Video Demo](https://i.imgur.com/wKv9MSR.mp4)
 
 ### Recipe
 | Materials | Station |
