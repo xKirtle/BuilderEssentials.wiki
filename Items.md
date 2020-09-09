@@ -8,6 +8,7 @@ Note: Some item sprites are just placeholders for the time being
    * [Super Painting Tool](#-super-painting-tool---right-click-to-open-its-menu)
    * [Multi Wand](#-multi-wand---right-click-to-open-its-menu)
    * [Mirror Wand](#-mirror-wand)
+   * [Shapes Drawer](#-shapes-drawer)
 ### 2. Placeable
    * [PreHardmode Crafting Station](#-prehardmode-crafting-station)
    * [Hardmode Crafting Station](#-hardmode-crafting-station)
@@ -17,7 +18,7 @@ Note: Some item sprites are just placeholders for the time being
 
 # Items
 
-## ![AutoHammer](https://i.imgur.com/SYZGhns.png) Auto Hammer - Right Click to open its menu
+## ![AutoHammer](https://i.imgur.com/QBJZL6D.png) Auto Hammer - Right Click to open its menu
 Can be used as a modded hammer as well as a vanilla one.
 
 ![UI](https://i.imgur.com/8VgZWQY.png)
@@ -30,7 +31,7 @@ If no slope is selected, it will behave as a normal hammer.
 | 1x <img title="Pwnhammer" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/de/Pwnhammer.png?version=508302b6a63006ee4394dedb93bf3307" width="32"> + 200x <img title="Wood" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/df/Wood.png?version=6b6a48b7f7862ebc861fe160dc49d182" width="24"> | <img title="Mythril Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png?version=96505421b5bfb47c2c6d184c0f01bfd4" width="32"> <img title="Orichalcum Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/dc/Orichalcum_Anvil.png?version=4b1345f8f3cd79198e8a1128db771b92" width="32"> |
 
 
-## ![FillWand](https://i.imgur.com/7zQ7d7c.png) Fill Wand
+## ![FillWand](https://i.imgur.com/dClNocn.png) Fill Wand
 Great to fill or make huge holes.
 
 Mouse Button | Description
@@ -70,7 +71,7 @@ Combines all Spectre Paint Tools. Can be used with either Vanilla Paint or the I
 | 1x <img title="Spectre Paintbrush" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c0/Spectre_Paintbrush.png?version=a77b2d83108899f65589fdb828c50f85" width="30"> + 1x <img title="Spectre Paint Roller" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/37/Spectre_Paint_Roller.png?version=54d1cdbe835468601c4f0831436c8062" width="30"> + 1x <img title="Spectre Paint Scraper" src="https://gamepedia.cursecdn.com/terraria_gamepedia/7/79/Spectre_Paint_Scraper.png?version=9c1f2a98857cd2558fdd2afcbd8d23b0" width="30"> | <img title="Mythril Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png?version=96505421b5bfb47c2c6d184c0f01bfd4" width="32"> <img title="Orichalcum Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/dc/Orichalcum_Anvil.png?version=4b1345f8f3cd79198e8a1128db771b92" width="32"> |
 
 
-## ![MultiWand](https://i.imgur.com/SxLGAzy.png) Multi Wand - Right Click to open its menu
+## ![MultiWand](https://i.imgur.com/xrEMLdG.png) Multi Wand - Right Click to open its menu
 Combines all building wands in the game. Requires the selected wand specific blocks to use.
 
 ![ExampleUI](https://i.imgur.com/GxpircS.png)
@@ -99,6 +100,22 @@ Mirror Axis can be 1 or 2 wide in all 4 directions.
 | --------- | ------- |
 | 1x <img title="Any Magic Mirror" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1d/Magic_Mirror.png/revision/latest/scale-to-width-down/24?cb=20200516215014" width="24"> + 25x <img title="Soul of Light" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/3/3d/Soul_of_Light.gif/revision/latest/scale-to-width-down/22?cb=20171118022840" width="22"> + 25x <img title="Soul of Night" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/0/02/Soul_of_Night.gif/revision/latest/scale-to-width-down/22?cb=20171118022842" width="22">| <img title="Mythril Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Mythril_Anvil.png?version=96505421b5bfb47c2c6d184c0f01bfd4" width="32"> <img title="Orichalcum Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/dc/Orichalcum_Anvil.png?version=4b1345f8f3cd79198e8a1128db771b92" width="32"> |
 
+## ![Shapes Drawer](https://i.imgur.com/OWgEI2c.png) Shapes Drawer
+Used to draw shapes
+
+Mouse Button | Description
+------- | ------------
+Middle | Click on a tile to select the "working" tile type
+Left | Places "working" tiles
+Right | Makes selection
+LShift | Square selection (Circles/Squares)
+
+![Demo](https://i.imgur.com/wKv9MSR.gif)
+
+### Recipe
+| Materials | Station |
+| --------- | ------- |
+| 1x <img title="Copper Pickaxe" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d7/Copper_Pickaxe.png" width="32"> + 1x <img title="Copper Axe" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/2/21/Copper_Axe.png" width="32"> + 1x <img title="Copper Hammer" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4a/Copper_Hammer.png" width="32"> or  1x <img title="Tin Pickaxe" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/3/39/Tin_Pickaxe.png" width="32"> + 1x <img title="Tin Axe" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/7/7a/Tin_Axe.png" width="32"> + 1x <img title="Tin Hammer" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/f/fc/Tin_Hammer.png" width="32">| <img title="Iron Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Iron_Anvil.png?version=ab26df0391b2576658c3840729353505" width="32"> <img title="Lead Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/32/Lead_Anvil.png?version=9b60055a85a55ec9f9189a708fff6a75" width="32"> |
 
 # Placeable
 
