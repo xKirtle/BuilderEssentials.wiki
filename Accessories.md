@@ -44,4 +44,4 @@ Allows the player to use it like a normal ruler except it can bend
 | Left | Down to select starting point and release to select ending point |
 | Right | Bend the Ruler selection |
 
-<img title="Video Demo" src="https://i.imgur.com/4iSGCjt.gif" width="500">
+<img title="Video Demo" src="https://media2.giphy.com/media/3eteaKmqR6kA6I2ACr/giphy.gif" width="500">
