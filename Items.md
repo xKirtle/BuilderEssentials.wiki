@@ -21,7 +21,7 @@ Note: Some item sprites are just placeholders for the time being
 ## ![AutoHammer](https://i.imgur.com/QBJZL6D.png) Auto Hammer - Right Click to open its menu
 Can be used as a modded hammer as well as a vanilla one.
 
-![UI](https://i.imgur.com/8VgZWQY.png)
+![UI](https://i.imgur.com/5LkKKXG.png)
 
 If no slope is selected, it will behave as a normal hammer.
 
@@ -42,7 +42,7 @@ Right | Removes "working" tiles
 
 Below we can see that the "working" tile is the Boreal Wood. The selection (blue squares) ranges from a 1x1-6x6 area of tiles.
 
-![Demo](https://i.imgur.com/LKlgrlW.gif)
+![Demo](https://media4.giphy.com/media/KR6VHa82HD7m0zx7tP/giphy.gif)
 
 Selection must be increased/decreased with a hotkey that is **DISABLED** by default.
 
@@ -59,10 +59,22 @@ If present in the inventory, will provide infinite paint to the Super Painting T
 | --------- | ------- |
 | 999x <img title="Deep Red Paint" src="https://gamepedia.cursecdn.com/terraria_gamepedia/d/da/Deep_Red_Paint.png?version=a8c1a0a7698b17d181271e657b3129a2" width="22"> + 999x <img title="Deep Green Paint" src="https://gamepedia.cursecdn.com/terraria_gamepedia/e/eb/Deep_Green_Paint.png?version=a731aacacdc0c31f2ea0f55af1cb3297" width="22"> + 999x <img title="Deep Blue Paint" src="https://gamepedia.cursecdn.com/terraria_gamepedia/6/65/Deep_Blue_Paint.png?version=9939537d63a46c38b0f9e8b96ab7c86c" width="22"> + 999x <img title="Negative Paint" src="https://gamepedia.cursecdn.com/terraria_gamepedia/1/18/Negative_Paint.png?version=0e62b3beb30a52a679e663ec5bc1c54c" width="22">| <img title="Dye Vat" src="https://gamepedia.cursecdn.com/terraria_gamepedia/8/8f/Dye_Vat_%28placed%29.gif?version=78c62fad45f5dda1ee1745a33c972909" width="48">|
 
+## ![PaintingTool](https://i.imgur.com/Inpn2mr.png) Painting Tool - Right Click to open its menu
+Combines all Paint Tools. Can be used with either Vanilla Paint or the Infinite Paint Bucket.
+
+![ExampleUI](https://i.imgur.com/FrNgRSi.png)
+
+
+### Recipe
+| Materials | Station |
+| --------- | ------- |
+| 1x <img title="Paintbrush" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c4/Paintbrush.png/revision/latest/scale-to-width-down/26?cb=20200516220138" width="30"> + 1x <img title="Paint Roller" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/7/75/Paint_Roller.png/revision/latest/scale-to-width-down/38?cb=20200516220132" width="30"> + 1x <img title="Paint Scraper" src="https://static.wikia.nocookie.net/terraria_gamepedia/images/3/3d/Paint_Scraper.png/revision/latest/scale-to-width-down/28?cb=20200516220134" width="30"> | <img title="Iron Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Iron_Anvil.png?version=ab26df0391b2576658c3840729353505" width="32"> <img title="Lead Anvil" src="https://gamepedia.cursecdn.com/terraria_gamepedia/3/32/Lead_Anvil.png?version=9b60055a85a55ec9f9189a708fff6a75" width="32"> |
+
+
 ## ![SuperPaintingTool](https://i.imgur.com/s9OYaOj.png) Super Painting Tool - Right Click to open its menu
 Combines all Spectre Paint Tools. Can be used with either Vanilla Paint or the Infinite Paint Bucket.
 
-![ExampleUI](https://i.imgur.com/DtUdbFA.png)
+![ExampleUI](https://i.imgur.com/pl7uk35.png)
 
 
 ### Recipe
@@ -74,7 +86,7 @@ Combines all Spectre Paint Tools. Can be used with either Vanilla Paint or the I
 ## ![MultiWand](https://i.imgur.com/xrEMLdG.png) Multi Wand - Right Click to open its menu
 Combines all building wands in the game. Requires the selected wand specific blocks to use.
 
-![ExampleUI](https://i.imgur.com/GxpircS.png)
+![ExampleUI](https://i.imgur.com/dcz7I3u.png)
 
 ### Recipe
 | Materials | Station |
@@ -110,7 +122,7 @@ Left | Places "working" tiles
 Right | Makes selection
 LShift | Square selection (Circles/Squares)
 
-[Video Demo](https://i.imgur.com/wKv9MSR.mp4)
+![Video Demo](https://media2.giphy.com/media/vznHXwmSWzt6MUFRCQ/giphy.gif)
 
 ### Recipe
 | Materials | Station |
