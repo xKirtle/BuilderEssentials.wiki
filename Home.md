@@ -8,4 +8,3 @@ Mod Browser down? [Direct Download](https://github.com/xKirtle/BuilderEssentials
 ## Index
 * [Accessories](https://github.com/xKirtle/BuilderEssentials/wiki/Accessories)
 * [Items](https://github.com/xKirtle/BuilderEssentials/wiki/Items)
-* [Mechanics](https://github.com/xKirtle/BuilderEssentials/wiki/Mechanics)
