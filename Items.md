@@ -40,7 +40,7 @@ Middle | Click on a tile to select the "working" tile type
 Left | Places "working" tiles
 Right | Removes "working" tiles
 
-Below we can see that the "working" tile is the Boreal Wood. The selection (blue squares) ranges from a 1x1-6x6 area of tiles.
+Below we can see that the "working" tile is the Diamond Gemspark Block. The selection (blue squares) ranges from a 1x1-6x6 area of tiles.
 
 ![Demo](https://media4.giphy.com/media/KR6VHa82HD7m0zx7tP/giphy.gif)
 
